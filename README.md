@@ -3,6 +3,8 @@
 A simple and clean React-based Weather Application that allows users to search for weather conditions of any city using live API data. The app displays temperature, humidity, min/max temperature, weather description, and changes the background image + icon based on weather conditions.
 
 ![Weather App Screenshot]('/Users/aditya/Desktop/Screenshot 2025-12-09 at 23.41.56.png')
+<img width="1512" height="907" alt="Screenshot 2025-12-09 at 23 41 56" src="https://github.com/user-attachments/assets/cbb2e6a9-4729-4b37-b81f-df0d0f8378ce" />
+
 
 🚀 Features
 
